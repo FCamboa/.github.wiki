@@ -127,6 +127,9 @@ private val dataSet: List<Informative> (No Parametro)
 
 Colocar onItemClick apenas se necessario
 
+## NestedScrollView ou ScrollView?
+
+Usar NestedScrollView apenas quando houver RecyclerVier, caso contrario usar ScrollView
 
 Basico
 
