@@ -101,6 +101,11 @@ Com SearchBar
 
     </com.google.android.material.appbar.AppBarLayout>
 
+    <com.google.android.material.search.SearchView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_anchor="@id/search_bar" />
+
 ```
 
 Deve ser filha dirata da Coordinator
