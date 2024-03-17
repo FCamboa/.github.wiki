@@ -35,8 +35,8 @@ Usar LinearLayoutCompat ao inves de LinearLayout
 
 ## setups
 
-- Usar setupRecyclerView para prepara lista
-- Usar setupToolbar para adicionar evento do botão de navegaçção
+- Usar `setupRecyclerView` para prepara lista
+- Usar `setupToolbar` para adicionar evento do botão de navegaçção
 
 ```
 private fun setupToolbar() {
@@ -44,7 +44,7 @@ private fun setupToolbar() {
     }
 ```
 
-- Usar setupListeners para adicionar eventos dos botões da tela 
+- Usar `setupListeners` para adicionar eventos dos botões da tela 
 
 
 ## AppBarLayout
