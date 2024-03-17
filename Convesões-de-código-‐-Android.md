@@ -131,7 +131,7 @@ Colocar onItemClick apenas se necessario
 
 Usar NestedScrollView apenas quando houver RecyclerVier, caso contrario usar ScrollView
 
-Basico
+## Basico
 
 Sempre usar binding
 Sempre colocar string.xml
