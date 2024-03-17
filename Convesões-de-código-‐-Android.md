@@ -33,7 +33,21 @@ Deixar padrões
 Usar LinearLayoutCompat ao inves de LinearLayout
 
 
-AppBarLayout
+## setups
+
+- Usar setupRecyclerView para prepara lista
+- Usar setupToolbar para adicionar evento do botão de navegaçção
+
+```
+private fun setupToolbar() {
+        binding.toolbar.setNavigationOnClickListener { finish() }
+    }
+```
+
+- Usar setupListeners para adicionar eventos dos botões da tela 
+
+
+## AppBarLayout
 Usar sequintes modelos
 
 Sem SearchBar
