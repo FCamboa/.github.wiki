@@ -6,7 +6,9 @@
 android:layout_marginVertical="4dp"
 
 ### Layout dentro do CardView
+```
 android:layout_margin="16dp"
+```
 
 TextViews dentro do Layout
 android:layout_marginBottom="8dp" (Verifcar necessidade, caso tenha outra TextView embaixo)
